@@ -9,4 +9,4 @@ COPY Caddyfile /etc/caddy/Caddyfile
 
 EXPOSE 10000
 
-CMD sh -c "chisel server --port 8080 --reverse --auth user:mypassword123 & caddy run --config /etc/caddy/Caddyfile"
+CMD sh -c "chisel server --port 8080 --reverse --auth user:Arnav@09082012 & caddy run --config /etc/caddy/Caddyfile"
