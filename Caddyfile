@@ -1,0 +1,11 @@
+:10000 {
+    handle /tunnel* {
+        reverse_proxy localhost:8080
+    }
+    handle /audio* {
+        reverse_proxy localhost:8081
+    }
+    handle {
+        reverse_proxy localhost:6080
+    }
+}
